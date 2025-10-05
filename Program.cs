@@ -2,12 +2,12 @@ using HtmlAgilityPack;
 using Strinova.Endpoints;
 using Strinova.Startup;
 
-var htmlDoc = await GetData();
-var weapons = htmlDoc?.GetElementbyId("Primary_weapons").ParentNode.ParentNode.NextSibling.SelectNodes("""td//a""");
-foreach (var weapon in weapons)
-{
-    Console.WriteLine(weapon.OuterHtml);
-}
+// var htmlDoc = await GetData();
+// var weapons = htmlDoc?.GetElementbyId("Primary_weapons").ParentNode.ParentNode.NextSibling.SelectNodes("""td//a""");
+// foreach (var weapon in weapons)
+// {
+//     Console.WriteLine(weapon.OuterHtml);
+// }
 // Console.WriteLine(weapons.OuterHtml);
 var builder = WebApplication.CreateBuilder(args);
 
@@ -31,7 +31,7 @@ app.UseSwaggerUI();
 
 app.AddFormEndpoints();
 
-//app.Run();
+app.Run();
 
 static async Task<HtmlDocument?> GetData(string url = """https://strinova.org/wiki/Main_Page""", string outputFilePath = """./output.html""")
 {
