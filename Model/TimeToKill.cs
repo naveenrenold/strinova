@@ -1,31 +1,31 @@
 namespace Strinova.Model
 {
-    public class TimeToKill(Damage damage, int ROF)
+    public class DPS(Damage damage, int ROF, double stringifiedMultiplier = 1)
     {
-        public int TimeToKillatHead10 { get; set; } = CalcTimeToKill(damage.DamageatHead10, ROF);
-        public int TimeToKillatBody10 { get; set; } = CalcTimeToKill(damage.DamageatBody10, ROF);
-        public int TimeToKillatLeg10 { get; set; } = CalcTimeToKill(damage.DamageatLeg10, ROF);
-        public int TimeToKillatHead30 { get; set; } = CalcTimeToKill(damage.DamageatHead30, ROF);
-        public int TimeToKillatBody30 { get; set; } = CalcTimeToKill(damage.DamageatBody30, ROF);
-        public int TimeToKillatLeg30 { get; set; } = CalcTimeToKill(damage.DamageatLeg30, ROF);
-        public int TimeToKillatHead50 { get; set; } = CalcTimeToKill(damage.DamageatHead50, ROF);
-        public int TimeToKillatBody50 { get; set; } = CalcTimeToKill(damage.DamageatBody50, ROF);
-        public int TimeToKillatLeg50 { get; set; } = CalcTimeToKill(damage.DamageatLeg50, ROF);
-        private static int CalcTimeToKill(int damageAtRange, int ROF)
+        public int DPSatHead10 { get; set; } = CalcDPS(damage.DamageatHead10, ROF, stringifiedMultiplier);
+        public int DPSatBody10 { get; set; } = CalcDPS(damage.DamageatBody10, ROF, stringifiedMultiplier);
+        public int DPSatLeg10 { get; set; } = CalcDPS(damage.DamageatLeg10, ROF, stringifiedMultiplier);
+        public int DPSatHead30 { get; set; } = CalcDPS(damage.DamageatHead30, ROF, stringifiedMultiplier);
+        public int DPSatBody30 { get; set; } = CalcDPS(damage.DamageatBody30, ROF, stringifiedMultiplier);
+        public int DPSatLeg30 { get; set; } = CalcDPS(damage.DamageatLeg30, ROF, stringifiedMultiplier);
+        public int DPSatHead50 { get; set; } = CalcDPS(damage.DamageatHead50, ROF, stringifiedMultiplier);
+        public int DPSatBody50 { get; set; } = CalcDPS(damage.DamageatBody50, ROF, stringifiedMultiplier);
+        public int DPSatLeg50 { get; set; } = CalcDPS(damage.DamageatLeg50, ROF, stringifiedMultiplier);
+        private static int CalcDPS(int damageAtRange, int ROF, double stringifiedMultiplier = 1)
         {
-            return damageAtRange * ROF / 600;
+            return (int)(damageAtRange * ROF / 600 * stringifiedMultiplier);
         }
         public override string ToString()
         {
-            return $"Time to Kill at 10 range Head is {TimeToKillatHead10}" +
-            $"Time to Kill at 30 range Head is {TimeToKillatHead30}" +
-            $"Time to Kill at 50 range Head is {TimeToKillatHead50}" +
-            $"Time to Kill at 10 range Body is {TimeToKillatBody10}" +
-            $"Time to Kill at 30 range Body is {TimeToKillatBody30}" +
-            $"Time to Kill at 50 range Body is {TimeToKillatBody50}" +
-            $"Time to Kill at 10 range Leg is {TimeToKillatLeg10}" +
-            $"Time to Kill at 30 range Leg is {TimeToKillatLeg30}" +
-            $"Time to Kill at 50 range Leg is {TimeToKillatLeg50}";
+            return $"Time to Kill at 10 range Head is {DPSatHead10} \n" +
+            $"Time to Kill at 30 range Head is {DPSatHead30} \n" +
+            $"Time to Kill at 50 range Head is {DPSatHead50} \n" +
+            $"Time to Kill at 10 range Body is {DPSatBody10} \n" +
+            $"Time to Kill at 30 range Body is {DPSatBody30} \n" +
+            $"Time to Kill at 50 range Body is {DPSatBody50} \n" +
+            $"Time to Kill at 10 range Leg is {DPSatLeg10} \n" +
+            $"Time to Kill at 30 range Leg is {DPSatLeg30} \n" +
+            $"Time to Kill at 50 range Leg is {DPSatLeg50}\n";
         }
     }
 }

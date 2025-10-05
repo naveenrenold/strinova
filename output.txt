@@ -1,0 +1,121 @@
+Lawine:
+Time to Kill at 10 range Head is 33 
+Time to Kill at 30 range Head is 24 
+Time to Kill at 50 range Head is 24 
+Time to Kill at 10 range Body is 22 
+Time to Kill at 30 range Body is 16 
+Time to Kill at 50 range Body is 16 
+Time to Kill at 10 range Leg is 16 
+Time to Kill at 30 range Leg is 12 
+Time to Kill at 50 range Leg is 12
+
+Audrey:
+Time to Kill at 10 range Head is 32 
+Time to Kill at 30 range Head is 29 
+Time to Kill at 50 range Head is 26 
+Time to Kill at 10 range Body is 20 
+Time to Kill at 30 range Body is 19 
+Time to Kill at 50 range Body is 17 
+Time to Kill at 10 range Leg is 14 
+Time to Kill at 30 range Leg is 13 
+Time to Kill at 50 range Leg is 12
+
+Fushia:
+Time to Kill at 10 range Head is 33 
+Time to Kill at 30 range Head is 28 
+Time to Kill at 50 range Head is 26 
+Time to Kill at 10 range Body is 22 
+Time to Kill at 30 range Body is 18 
+Time to Kill at 50 range Body is 17 
+Time to Kill at 10 range Leg is 15 
+Time to Kill at 30 range Leg is 12 
+Time to Kill at 50 range Leg is 12
+
+Michelle:
+Time to Kill at 10 range Head is 32 
+Time to Kill at 30 range Head is 27 
+Time to Kill at 50 range Head is 25 
+Time to Kill at 10 range Body is 21 
+Time to Kill at 30 range Body is 18 
+Time to Kill at 50 range Body is 17 
+Time to Kill at 10 range Leg is 14 
+Time to Kill at 30 range Leg is 12 
+Time to Kill at 50 range Leg is 12
+
+Leona:
+Time to Kill at 10 range Head is 31 
+Time to Kill at 30 range Head is 29 
+Time to Kill at 50 range Head is 26 
+Time to Kill at 10 range Body is 20 
+Time to Kill at 30 range Body is 13 
+Time to Kill at 50 range Body is 17 
+Time to Kill at 10 range Leg is 14 
+Time to Kill at 30 range Leg is 19 
+Time to Kill at 50 range Leg is 12
+
+Ming:
+Time to Kill at 10 range Head is 32 
+Time to Kill at 30 range Head is 27 
+Time to Kill at 50 range Head is 25 
+Time to Kill at 10 range Body is 21 
+Time to Kill at 30 range Body is 17 
+Time to Kill at 50 range Body is 16 
+Time to Kill at 10 range Leg is 14 
+Time to Kill at 30 range Leg is 12 
+Time to Kill at 50 range Leg is 12
+
+Madelena:
+Time to Kill at 10 range Head is 35 
+Time to Kill at 30 range Head is 34 
+Time to Kill at 50 range Head is 32 
+Time to Kill at 10 range Body is 20 
+Time to Kill at 30 range Body is 19 
+Time to Kill at 50 range Body is 18 
+Time to Kill at 10 range Leg is 13 
+Time to Kill at 30 range Leg is 13 
+Time to Kill at 50 range Leg is 12
+
+Yugiri:
+Time to Kill at 10 range Head is 34 
+Time to Kill at 30 range Head is 25 
+Time to Kill at 50 range Head is 25 
+Time to Kill at 10 range Body is 22 
+Time to Kill at 30 range Body is 16 
+Time to Kill at 50 range Body is 16 
+Time to Kill at 10 range Leg is 15 
+Time to Kill at 30 range Leg is 12 
+Time to Kill at 50 range Leg is 12
+
+Mara:
+Time to Kill at 10 range Head is 29 
+Time to Kill at 30 range Head is 20 
+Time to Kill at 50 range Head is 20 
+Time to Kill at 10 range Body is 23 
+Time to Kill at 30 range Body is 15 
+Time to Kill at 50 range Body is 15 
+Time to Kill at 10 range Leg is 15 
+Time to Kill at 30 range Leg is 10 
+Time to Kill at 50 range Leg is 10
+
+Meredith:
+Time to Kill at 10 range Head is 32 
+Time to Kill at 30 range Head is 31 
+Time to Kill at 50 range Head is 27 
+Time to Kill at 10 range Body is 21 
+Time to Kill at 30 range Body is 20 
+Time to Kill at 50 range Body is 18 
+Time to Kill at 10 range Leg is 14 
+Time to Kill at 30 range Leg is 13 
+Time to Kill at 50 range Leg is 12
+
+Galatea:
+Time to Kill at 10 range Head is 34 
+Time to Kill at 30 range Head is 25 
+Time to Kill at 50 range Head is 25 
+Time to Kill at 10 range Body is 23 
+Time to Kill at 30 range Body is 16 
+Time to Kill at 50 range Body is 16 
+Time to Kill at 10 range Leg is 15 
+Time to Kill at 30 range Leg is 12 
+Time to Kill at 50 range Leg is 12
+

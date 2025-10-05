@@ -1,0 +1,167 @@
+[
+  {
+    "Agent": "Lawine",
+    "ROF": "750",
+    "Damage": {
+      "DamageatHead10": "34",
+      "DamageatBody10": "23",
+      "DamageatLeg10": "16",
+      "DamageatHead30": "25",
+      "DamageatBody30": "17",
+      "DamageatLeg30": "12",
+      "DamageatHead50": "25",
+      "DamageatBody50": "17",
+      "DamageatLeg50": "12"
+    }
+  },
+  {
+    "Agent": "Audrey",
+    "ROF": "575",
+    "Damage": {
+      "DamageatHead10": "42",
+      "DamageatBody10": "28",
+      "DamageatLeg10": "19",
+      "DamageatHead30": "39",
+      "DamageatBody30": "26",
+      "DamageatLeg30": "18",
+      "DamageatHead50": "35",
+      "DamageatBody50": "23",
+      "DamageatLeg50": "16"
+    }
+  },
+  {
+    "Agent": "Fushia",
+    "ROF": "650",
+    "Damage": {
+      "DamageatHead10": "39",
+      "DamageatBody10": "26",
+      "DamageatLeg10": "18",
+      "DamageatHead30": "33",
+      "DamageatBody30": "22",
+      "DamageatLeg30": "15",
+      "DamageatHead50": "31",
+      "DamageatBody50": "21",
+      "DamageatLeg50": "14"
+    }
+  },
+  {
+    "Agent": "Michelle",
+    "ROF": "695",
+    "Damage": {
+      "DamageatHead10": "36",
+      "DamageatBody10": "24",
+      "DamageatLeg10": "16",
+      "DamageatHead30": "30",
+      "DamageatBody30": "20",
+      "DamageatLeg30": "14",
+      "DamageatHead50": "28",
+      "DamageatBody50": "19",
+      "DamageatLeg50": "13"
+    }
+  },
+  {
+    "Agent": "Leona",
+    "ROF": "600",
+    "Damage": {
+      "DamageatHead10": "39",
+      "DamageatBody10": "26",
+      "DamageatLeg10": "18",
+      "DamageatHead30": "37",
+      "DamageatBody30": "17",
+      "DamageatLeg30": "24",
+      "DamageatHead50": "33",
+      "DamageatBody50": "22",
+      "DamageatLeg50": "15"
+    }
+  },
+  {
+    "Agent": "Ming",
+    "ROF": "600",
+    "Damage": {
+      "DamageatHead10": "40",
+      "DamageatBody10": "27",
+      "DamageatLeg10": "18",
+      "DamageatHead30": "34",
+      "DamageatBody30": "22",
+      "DamageatLeg30": "16",
+      "DamageatHead50": "32",
+      "DamageatBody50": "21",
+      "DamageatLeg50": "15"
+    }
+  },
+  {
+    "Agent": "Madelena",
+    "ROF": "300",
+    "Damage": {
+      "DamageatHead10": "89",
+      "DamageatBody10": "51",
+      "DamageatLeg10": "35",
+      "DamageatHead30": "87",
+      "DamageatBody30": "49",
+      "DamageatLeg30": "34",
+      "DamageatHead50": "83",
+      "DamageatBody50": "47",
+      "DamageatLeg50": "33"
+    }
+  },
+  {
+    "Agent": "Yugiri",
+    "ROF": "720",
+    "Damage": {
+      "DamageatHead10": "36",
+      "DamageatBody10": "24",
+      "DamageatLeg10": "16",
+      "DamageatHead30": "27",
+      "DamageatBody30": "18",
+      "DamageatLeg30": "13",
+      "DamageatHead50": "27",
+      "DamageatBody50": "18",
+      "DamageatLeg50": "13"
+    }
+  },
+  {
+    "Agent": "Mara",
+    "ROF": "740",
+    "Damage": {
+      "DamageatHead10": "30",
+      "DamageatBody10": "24",
+      "DamageatLeg10": "16",
+      "DamageatHead30": "21",
+      "DamageatBody30": "16",
+      "DamageatLeg30": "11",
+      "DamageatHead50": "21",
+      "DamageatBody50": "16",
+      "DamageatLeg50": "11"
+    }
+  },
+  {
+    "Agent": "Meredith",
+    "ROF": "690",
+    "Damage": {
+      "DamageatHead10": "36",
+      "DamageatBody10": "24",
+      "DamageatLeg10": "16",
+      "DamageatHead30": "34",
+      "DamageatBody30": "22",
+      "DamageatLeg30": "15",
+      "DamageatHead50": "30",
+      "DamageatBody50": "20",
+      "DamageatLeg50": "14"
+    }
+  },
+  {
+    "Agent": "Galatea",
+    "ROF": "700",
+    "Damage": {
+      "DamageatHead10": "37",
+      "DamageatBody10": "25",
+      "DamageatLeg10": "17",
+      "DamageatHead30": "28",
+      "DamageatBody30": "18",
+      "DamageatLeg30": "13",
+      "DamageatHead50": "28",
+      "DamageatBody50": "18",
+      "DamageatLeg50": "13"
+    }
+  }
+]

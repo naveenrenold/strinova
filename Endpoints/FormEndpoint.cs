@@ -3,6 +3,7 @@ using Strinova.Model;
 using Strinova.Validator.Model;
 using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
+using System.Text;
 
 namespace Strinova.Endpoints
 {
@@ -11,7 +12,7 @@ namespace Strinova.Endpoints
         public static void AddFormEndpoints(this WebApplication app)
         {
             app.MapGet("/form", GetForm).DisableAntiforgery();
-            app.MapGet("/ttk", GetTTK).DisableAntiforgery();
+            app.MapPost("/dps", GetDps).DisableAntiforgery();
         }
         public static async Task<IResult> GetForm(IFormDL formDL, [AsParameters] QueryFilter<FormResponse> filter)
         {
@@ -36,13 +37,26 @@ namespace Strinova.Endpoints
             {
                 return error;
             }
+
             return string.Empty;
         }
-        public static string GetTTK([AsParameters] Damage damage, [FromQuery] int rof, [FromQuery] string AgentName)
+        public static IResult GetDps([FromBody] DspRequest[] request, [FromQuery] double stringifiedMultiplier)
         {
-            var timeToKill = new TimeToKill(damage, rof);
-            return AgentName + ":\n" + timeToKill.ToString();
-
+            if (request == null || request.Length == 0)
+            {
+                return Results.BadRequest();
+            }
+            var stringBuilder = new StringBuilder();
+            foreach (var agentDetail in request)
+            {
+                var dps = new DPS(agentDetail.Damage, agentDetail.ROF, stringifiedMultiplier);
+                stringBuilder = stringBuilder.Append(agentDetail.Agent + ":\n" + dps.ToString() + "\n");
+            }
+            using (var fileReader = new StreamWriter("output.txt"))
+            {
+                fileReader.Write(stringBuilder.ToString());
+            }
+            return Results.Ok(stringBuilder.ToString());
         }
     }
 }
